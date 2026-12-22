@@ -1,0 +1,1035 @@
+{
+  "horizon_days": 120,
+  "postal_codes": [
+    "75001",
+    "75002",
+    "75003",
+    "75004"
+  ],
+  "partners": [
+    {
+      "name": "Mairie de Paris Centre",
+      "category": "Mairie de Paris Centre",
+      "origin": "fichier",
+      "aliases": [
+        "mairie de paris centre",
+        "mairie paris centre"
+      ],
+      "url": "https://mairiepariscentre.paris.fr/jeunesse",
+      "original_name": "Mairie de Paris Centre",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "DASCO",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DASCO",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "DSP",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DSP",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "DPMP",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DPMP",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "DSOL",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DSOL",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "DFPE – CASPE",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DFPE – CASPE",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "DAC",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DAC",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "DJS",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DJS",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "DDCT",
+      "category": "Directions de la Ville",
+      "origin": "fichier",
+      "aliases": [],
+      "url": null,
+      "original_name": "DDCT",
+      "direct_sources": [],
+      "status": "à qualifier"
+    },
+    {
+      "name": "Paris Anim' Ruth Bader Ginsburg",
+      "category": "Équipements jeunesse (CPA/EPJ)",
+      "origin": "fichier",
+      "aliases": [
+        "ruth bader ginsburg"
+      ],
+      "url": "https://mairiepariscentre.paris.fr/pages/les-dispositifs-de-la-ville-de-paris-pour-les-jeunes-31863",
+      "original_name": "CPA Ruth Bader Ginsburg (anciennement Les Halles)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Paris Anim' Pôle Simon Le Franc",
+      "category": "Équipements jeunesse (CPA/EPJ)",
+      "origin": "fichier",
+      "aliases": [
+        "simon le franc",
+        "simon lefranc"
+      ],
+      "url": "https://mairiepariscentre.paris.fr/pages/les-dispositifs-de-la-ville-de-paris-pour-les-jeunes-31863",
+      "original_name": "CPA Pôle Simon Lefranc",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Quartier Jeunes",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "quartier jeunes",
+        "quartier jeune"
+      ],
+      "url": "https://www.paris.fr/lieux/qj-quartier-jeunes-19858",
+      "original_name": "QJ",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CIDJ",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "cidj",
+        "centre d information et de documentation jeunesse"
+      ],
+      "url": "https://www.cidj.com/agendas",
+      "original_name": "CIDJ",
+      "direct_sources": [
+        "cidj"
+      ],
+      "status": "direct"
+    },
+    {
+      "name": "Mission locale – site Centre",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "mission locale de paris",
+        "mission locale paris",
+        "mission locale"
+      ],
+      "url": "https://www.missionlocale.paris/evenements/?pg=1",
+      "original_name": "Mission locale – site Centre",
+      "direct_sources": [
+        "mission-locale"
+      ],
+      "status": "direct"
+    },
+    {
+      "name": "La Cravate Solidaire",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "la cravate solidaire"
+      ],
+      "url": "https://lacravatesolidaire.org/paris",
+      "original_name": "La Cravate Solidaire",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CIEJ Paris Centre (Sauvegarde de Paris)",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "ciej",
+        "centre d initiatives pour l emploi des jeunes"
+      ],
+      "url": null,
+      "original_name": "CIEJ Paris Centre (Sauvegarde de Paris)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Article 1",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "article 1",
+        "article un"
+      ],
+      "url": null,
+      "original_name": "Article 1",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "France Travail – site Paul Lelong",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "france travail paul lelong",
+        "pole emploi paul lelong",
+        "agence paul lelong"
+      ],
+      "url": null,
+      "original_name": "Pôle emploi – site Paul Lelong",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Centre social Cerise",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "centre cerise",
+        "centre social cerise",
+        "centre socioculturel cerise",
+        "cerise"
+      ],
+      "url": "https://www.centrecerise.com/",
+      "original_name": "Centre social Cerise",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "FJT Cerise",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "fjt cerise",
+        "foyer de jeunes travailleurs cerise"
+      ],
+      "url": null,
+      "original_name": "FJT Cerise",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Centre social La Clairière",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "centre social la clairiere",
+        "centre socioculturel la clairiere",
+        "casp la clairiere"
+      ],
+      "url": null,
+      "original_name": "Centre social La Clairière",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Club de prévention La Clairière",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "club de prevention la clairiere"
+      ],
+      "url": null,
+      "original_name": "Club de prévention La Clairière",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "La Clairière TAC",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "la clairiere tac"
+      ],
+      "url": null,
+      "original_name": "La Clairière TAC",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Préfecture de Police",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "prefecture de police"
+      ],
+      "url": null,
+      "original_name": "Préfecture de Police",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CAF",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "caisse d allocations familiales",
+        "caf de paris"
+      ],
+      "url": null,
+      "original_name": "CAF",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "ALJT Célestins",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "aljt celestins",
+        "residence celestins"
+      ],
+      "url": null,
+      "original_name": "ALJT Célestins",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CLT La Vigie",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "clt la vigie",
+        "la vigie"
+      ],
+      "url": null,
+      "original_name": "CLT La Vigie",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "FIT, Une Femme, Un toit (CHRS UniversElles)",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "fit une femme un toit",
+        "chrs universelles"
+      ],
+      "url": null,
+      "original_name": "FIT, Une Femme, Un toit (CHRS UniversElles)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CHU Rue St Denis",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "chu rue saint denis",
+        "chu rue st denis"
+      ],
+      "url": null,
+      "original_name": "CHU Rue St Denis",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CHU l'Escale (accueille en diffus des jeunes LGBT de 18 à 35 ans)",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "chu l escale",
+        "chu escale"
+      ],
+      "url": null,
+      "original_name": "CHU l'Escale (accueille en diffus des jeunes LGBT de 18 à 35 ans)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Spot Beaumarchais (association AIDES)",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "spot beaumarchais"
+      ],
+      "url": null,
+      "original_name": "Spot Beaumarchais (association AIDES)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Hôtel Dieu – Centre de santé sexuelle",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "centre de sante sexuelle hotel dieu",
+        "centre de sante sexuelle de l hotel dieu"
+      ],
+      "url": null,
+      "original_name": "Hôtel Dieu – Centre de santé sexuelle",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Mouvement Français du Planning Familial 75",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "planning familial 75",
+        "planning familial de paris",
+        "planning familial paris"
+      ],
+      "url": null,
+      "original_name": "Mouvement Français du Planning Familial 75",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Centre LGBTQI Paris-IDF",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "centre lgbtqi de paris",
+        "centre lgbtqi paris",
+        "centre lgbt paris",
+        "centre lgbtqi"
+      ],
+      "url": "https://www.centrelgbtparis.org/agenda",
+      "original_name": "Centre LGBTQI Paris-IDF",
+      "direct_sources": [
+        "centre-lgbtqi"
+      ],
+      "status": "direct"
+    },
+    {
+      "name": "MAG Jeunes LGBT",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "mag jeunes lgbt",
+        "mag jeunes lgbti"
+      ],
+      "url": "https://www.mag-jeunes.org/",
+      "original_name": "MAG Jeunes LGBT",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Le Kiosque Infos SIDA et Toxicomanie (Groupe SOS)",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "kiosque infos sida",
+        "le kiosque infos sida"
+      ],
+      "url": null,
+      "original_name": "Le Kiosque Infos SIDA et Toxicomanie (Groupe SOS)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "L'institut de l'Engagement",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "institut de l'engagement"
+      ],
+      "url": null,
+      "original_name": "L'institut de l'Engagement",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "L'Ascenseur",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "l'ascenseur"
+      ],
+      "url": "https://www.lascenseur.org/nos-actions-de-plaidoyer/nos-evenements/",
+      "original_name": "L'Ascenseur",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Rêv'Elles",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "rev'elles",
+        "rev elles"
+      ],
+      "url": "https://revelles.org/",
+      "original_name": "Rêv'Elles",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CIO près du Tribunal des Enfants",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "cio pres du tribunal des enfants"
+      ],
+      "url": null,
+      "original_name": "CIO près du Tribunal des Enfants",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CRI (Centre de Recherches Interdisciplinaires)",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "centre de recherches interdisciplinaires",
+        "learning planet institute"
+      ],
+      "url": null,
+      "original_name": "CRI (Centre de Recherches Interdisciplinaires)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "AJSM",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "ajsm"
+      ],
+      "url": null,
+      "original_name": "AJSM",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Pierre Ducerf, l'association franco-chinoise",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "pierre ducerf"
+      ],
+      "url": null,
+      "original_name": "Pierre Ducerf, l'association franco-chinoise",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Association MIJE",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "association mije",
+        "mije"
+      ],
+      "url": null,
+      "original_name": "Association MIJE",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Deux Rives, association franco-marocaine",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "association deux rives",
+        "deux rives association franco marocaine"
+      ],
+      "url": null,
+      "original_name": "Deux Rives, association franco-marocaine",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "M'Panam association",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "m'panam",
+        "m panam"
+      ],
+      "url": null,
+      "original_name": "M'Panam association",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Latitude Sport & Culture association",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "latitude sport et culture",
+        "latitude sport culture",
+        "latitude sport & culture"
+      ],
+      "url": null,
+      "original_name": "Latitude Sport & Culture association",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Le Carreau du Temple",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "carreau du temple"
+      ],
+      "url": "https://www.lecarreaudutemple.eu/agenda/",
+      "original_name": "Carreau du Temple",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Studio 13/16 Pompidou",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "studio 13/16",
+        "studio 13 16"
+      ],
+      "url": null,
+      "original_name": "Studio 13/16 Pompidou",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Forum des Images",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "forum des images"
+      ],
+      "url": "https://www.forumdesimages.fr/agenda",
+      "original_name": "Forum des Images",
+      "direct_sources": [
+        "forum-images"
+      ],
+      "status": "direct"
+    },
+    {
+      "name": "Maison du Geste et de l’Image",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "maison du geste et de l'image",
+        "maison des gestes et de l'image"
+      ],
+      "url": "https://www.mgi-paris.org/rendez-vous-2026-2027/",
+      "original_name": "Maison des gestes et de l'image",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "La Gaîté Lyrique",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "gaite lyrique"
+      ],
+      "url": null,
+      "original_name": "La Gaîté Lyrique",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Labo des Histoires",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "labo des histoires"
+      ],
+      "url": "https://labodeshistoires.com/implantation/paris/",
+      "original_name": "Labo des Histoires",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "La Place",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "la place"
+      ],
+      "url": "https://laplace-paris.com/agenda/",
+      "original_name": "Le Centre Hip Hop La Place",
+      "direct_sources": [
+        "la-place"
+      ],
+      "status": "direct"
+    },
+    {
+      "name": "Maison des Initiatives Étudiantes",
+      "category": "Partenaires institutionnels et associatifs",
+      "origin": "fichier",
+      "aliases": [
+        "maison des initiatives etudiantes"
+      ],
+      "url": null,
+      "original_name": "Maison des Initiatives Étudiantes",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Collège César Franck",
+      "category": "Collèges",
+      "origin": "fichier",
+      "aliases": [
+        "Collège César Franck"
+      ],
+      "url": null,
+      "original_name": "Collège César Franck",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Collège Jean-Baptiste Poquelin (1er)",
+      "category": "Collèges",
+      "origin": "fichier",
+      "aliases": [
+        "Collège Jean-Baptiste Poquelin"
+      ],
+      "url": null,
+      "original_name": "Collège Jean-Baptiste Poquelin (1er)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Collège Victor Hugo (3e et annexe Épernon)",
+      "category": "Collèges",
+      "origin": "fichier",
+      "aliases": [
+        "Collège Victor Hugo"
+      ],
+      "url": null,
+      "original_name": "Collège Victor Hugo (3e et annexe Épernon)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Collège Pierre-Jean de Béranger",
+      "category": "Collèges",
+      "origin": "fichier",
+      "aliases": [
+        "Collège Pierre-Jean de Béranger"
+      ],
+      "url": null,
+      "original_name": "Collège Pierre-Jean de Béranger",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Collège Montgolfier",
+      "category": "Collèges",
+      "origin": "fichier",
+      "aliases": [
+        "Collège Montgolfier"
+      ],
+      "url": null,
+      "original_name": "Collège Montgolfier",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Collège Charlemagne",
+      "category": "Collèges",
+      "origin": "fichier",
+      "aliases": [
+        "Collège Charlemagne"
+      ],
+      "url": null,
+      "original_name": "Collège Charlemagne",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Collège Couperin",
+      "category": "Collèges",
+      "origin": "fichier",
+      "aliases": [
+        "Collège Couperin"
+      ],
+      "url": null,
+      "original_name": "Collège Couperin",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée Charlemagne",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée Charlemagne"
+      ],
+      "url": null,
+      "original_name": "Lycée Charlemagne",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée Pierre Lescot",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée Pierre Lescot"
+      ],
+      "url": null,
+      "original_name": "Lycée Pierre Lescot",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée professionnel Théophile Gautier",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée professionnel Théophile Gautier",
+        "lycee theophile gautier"
+      ],
+      "url": null,
+      "original_name": "Lycée professionnel Théophile Gautier",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée technologique François Truffaut / polyvalent Simone Weil",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée technologique François Truffaut",
+        "lycee francois truffaut",
+        "lycee simone weil"
+      ],
+      "url": null,
+      "original_name": "Lycée technologique François Truffaut / polyvalent Simone Weil",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée professionnel Abbé Grégoire",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée professionnel Abbé Grégoire",
+        "lycee abbe gregoire"
+      ],
+      "url": null,
+      "original_name": "Lycée professionnel Abbé Grégoire",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée Sophie Germain",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée Sophie Germain"
+      ],
+      "url": null,
+      "original_name": "Lycée Sophie Germain",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée Victor Hugo",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée Victor Hugo"
+      ],
+      "url": null,
+      "original_name": "Lycée Victor Hugo",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Lycée Turgot",
+      "category": "Lycées",
+      "origin": "fichier",
+      "aliases": [
+        "Lycée Turgot"
+      ],
+      "url": null,
+      "original_name": "Lycée Turgot",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Conseil Parisien de la Jeunesse (CPJ)",
+      "category": "Conseil Parisien de la Jeunesse",
+      "origin": "fichier",
+      "aliases": [
+        "conseil parisien de la jeunesse"
+      ],
+      "url": null,
+      "original_name": "Conseil Parisien de la Jeunesse (CPJ)",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Centre de santé Yvonne Pouzin",
+      "category": "Équipements cités dans les fonctions",
+      "origin": "fichier — fonction",
+      "aliases": [
+        "centre de sante yvonne pouzin"
+      ],
+      "url": null,
+      "department": "DSP",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "CMP Figuier",
+      "category": "Équipements cités dans les fonctions",
+      "origin": "fichier — fonction",
+      "aliases": [
+        "cmp figuier",
+        "centre medico psychologique figuier"
+      ],
+      "url": null,
+      "department": "DSP",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Fabrique de la Solidarité",
+      "category": "Équipements cités dans les fonctions",
+      "origin": "fichier — fonction",
+      "aliases": [
+        "fabrique de la solidarite"
+      ],
+      "url": "https://www.paris.fr/evenements/la-programmation-de-la-fabrique-de-la-solidarite-123091",
+      "department": "DSOL",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Médiathèque de la Canopée",
+      "category": "Équipements cités dans les fonctions",
+      "origin": "fichier — fonction",
+      "aliases": [
+        "mediatheque de la canopee"
+      ],
+      "url": "https://www.paris.fr/lieux/mediatheque-de-la-canopee-16634",
+      "department": "DAC",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "MVAC – site Louvre",
+      "category": "Équipements cités dans les fonctions",
+      "origin": "fichier — fonction",
+      "aliases": [
+        "mvac louvre",
+        "maison de la vie associative et citoyenne louvre"
+      ],
+      "url": null,
+      "department": "DDCT",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "MVAC – site Marais",
+      "category": "Équipements cités dans les fonctions",
+      "origin": "fichier — fonction",
+      "aliases": [
+        "mvac marais",
+        "maison de la vie associative et citoyenne marais"
+      ],
+      "url": null,
+      "department": "DDCT",
+      "direct_sources": [],
+      "status": "paris_data"
+    },
+    {
+      "name": "Académie du Climat",
+      "aliases": [
+        "academie du climat"
+      ],
+      "url": "https://www.academieduclimat.paris/agenda/",
+      "category": "Partenaire pilote existant",
+      "origin": "prototype précédent",
+      "direct_sources": [],
+      "status": "paris_data"
+    }
+  ],
+  "sources": [
+    {
+      "id": "paris-data",
+      "kind": "paris_api",
+      "enabled": true,
+      "name": "Que faire à Paris ?",
+      "url": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records"
+    },
+    {
+      "id": "la-place",
+      "kind": "la_place_html",
+      "enabled": true,
+      "name": "La Place — agenda officiel",
+      "url": "https://laplace-paris.com/agenda/",
+      "partner": "La Place"
+    },
+    {
+      "id": "cidj",
+      "kind": "cidj_agenda",
+      "enabled": true,
+      "name": "CIDJ — agenda officiel",
+      "url": "https://www.cidj.com/agendas",
+      "partner": "CIDJ"
+    },
+    {
+      "id": "mission-locale",
+      "kind": "mission_html",
+      "enabled": true,
+      "name": "Mission Locale — événements publics",
+      "url": "https://www.missionlocale.paris/evenements/?pg=1",
+      "partner": "Mission locale – site Centre"
+    },
+    {
+      "id": "centre-lgbtqi",
+      "kind": "lgbt_html",
+      "enabled": true,
+      "name": "Centre LGBTQI+ — agenda public jeunesse",
+      "url": "https://www.centrelgbtparis.org/agenda",
+      "partner": "Centre LGBTQI Paris-IDF"
+    },
+    {
+      "id": "forum-images",
+      "kind": "forum_html",
+      "enabled": true,
+      "name": "Forum des Images — agenda officiel",
+      "url": "https://www.forumdesimages.fr/agenda",
+      "partner": "Forum des Images"
+    }
+  ]
+}

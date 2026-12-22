@@ -1,0 +1,11 @@
+# Ne publier ni environnement Python, ni fichiers d'essai, ni secrets.
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+local/
+.env
+.env.*
+*.xlsx
+*.xls
+.DS_Store

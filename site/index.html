@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda jeunesse | Paris Centre</title>
+<meta name="description" content="Les événements et activités pour les jeunes à Paris Centre.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+<header class="hero"><div class="hero-content"><p class="eyebrow">PARIS CENTRE · JEUNESSE</p><h1>L’agenda jeunesse</h1><p>Les sorties, ateliers et rendez-vous pour les jeunes à Paris Centre.</p></div><div class="hero-art" aria-hidden="true"><div class="calendar-icon"><span></span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></header>
+<section class="filters" aria-label="Filtrer les événements">
+<div class="searchbar"><label for="search">Rechercher un événement</label><div class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="Ex. danse, atelier, Quartier Jeunes…"></div></div>
+<div class="filter-grid"><div><label for="partner">Partenaire</label><select id="partner"><option value="">Tous les partenaires</option></select></div><div><label for="category">Thématique</label><select id="category"><option value="">Toutes les thématiques</option></select></div><div><label for="period">Période</label><select id="period"><option value="">À venir</option><option value="7">7 prochains jours</option><option value="30">30 prochains jours</option></select></div><div><label for="price">Tarif</label><select id="price"><option value="">Tous les tarifs</option><option>Gratuit</option><option>Payant</option><option>Tarif à vérifier</option></select></div></div>
+</section>
+<div class="results-head"><div><h2>Prochains événements</h2><p id="status" role="status" aria-live="polite">Chargement…</p></div><button id="reset" type="button">Réinitialiser les filtres</button></div>
+<p id="warning" class="notice" hidden></p>
+<div id="events" class="events" aria-label="Liste des événements"></div>
+<button id="more" class="more" hidden type="button">Afficher plus d’événements</button>
+<details class="source-info"><summary>Sources et dernière actualisation</summary><p id="updated"></p><p>Les dates, publics et tarifs sont issus des publications des organisateurs. Vérifiez les informations et conditions d’inscription auprès d’eux. Les événements ne constituent pas une sélection municipale validée.</p><ul id="sources"></ul><p>Source Paris Data : <a href="https://opendata.paris.fr/explore/dataset/que-faire-a-paris-/information/" target="_blank" rel="noopener noreferrer">Que faire à Paris ?</a> (licence ODbL). Données adaptées et filtrées.</p><p>Les titres et métadonnées des agendas partenaires sont utilisés pour renvoyer vers les pages originales ; aucune image ni description longue n’est republiée.</p></details>
+<noscript><p>JavaScript est nécessaire pour afficher les événements. Consultez directement <a href="https://www.paris.fr/que-faire-a-paris">Que faire à Paris ?</a>.</p></noscript>
+</main><script src="events.js"></script><script src="app.js"></script>
+</body></html>

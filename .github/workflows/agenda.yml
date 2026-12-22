@@ -1,0 +1,73 @@
+# GitHub lit ce fichier quand le dépôt est en ligne.
+# Il ne reste pas à exécuter sur l'ordinateur : GitHub fournit une machine Linux.
+name: Actualiser et publier l’agenda
+
+on:
+  # Bouton Actions > Actualiser et publier l'agenda > Run workflow.
+  workflow_dispatch:
+  # Lundi, mercredi et vendredi à 06:17 UTC, soit 07:17 en hiver, 08:17 en été.
+  schedule:
+    - cron: '17 6 * * 1,3,5'
+  # Toute modification du projet sur main republie le site.
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+
+# Aucun droit de modifier ou de créer des fichiers dans le dépôt GitHub.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Éviter deux publications simultanées.
+concurrency:
+  group: agenda-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Récupérer le projet
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Installer Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Installer les dépendances du projet
+        run: python -m pip install -r requirements.txt
+
+      - name: Tester les fonctions (sans Internet)
+        run: python -m unittest discover -s tests -v
+
+      - name: Interroger les sources et générer les données
+        run: python collect.py
+
+      - name: Vérifier une dernière fois le périmètre Paris Centre
+        run: python collect.py --check
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      # Seuls les fichiers destinés à être affichés sont envoyés à Pages.
+      - name: Préparer le dossier du site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    # Si un test, la collecte principale ou le contrôle échoue, ne pas publier.
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publier l’agenda
+        id: deployment
+        uses: actions/deploy-pages@v4

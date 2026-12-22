@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Agenda : comprendre le code (démonstration sans Internet)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/decouvrir_agenda.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Agenda : test Paris Data (n'écrase pas le site)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/collect.py",
+      "args": ["--source", "paris-data"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

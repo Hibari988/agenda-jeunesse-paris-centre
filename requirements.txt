@@ -1,0 +1,3 @@
+# Python possède déjà les outils HTTP, JSON, HTML et les tests utilisés ici.
+# tzdata fournit les fuseaux horaires sur Windows et les systèmes sans base IANA.
+tzdata

@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Agenda : 1 - découvrir les données",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["decouvrir_agenda.py"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Agenda : 2 - lancer les tests",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["-m", "unittest", "discover", "-s", "tests", "-v"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Agenda : 3 - actualiser les événements",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["collect.py"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Agenda : 4 - afficher le site local",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["-m", "http.server", "8000", "--bind", "127.0.0.1", "--directory", "site"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    }
+  ]
+}
